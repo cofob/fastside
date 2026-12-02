@@ -322,7 +322,8 @@
           "url": "https://code.xbdm.fun/",
           "tags": [
             "clearnet",
-            "https"
+            "https",
+            "ipv4"
           ]
         },
         {
@@ -2622,8 +2623,12 @@
         {
           "url": "https://reddit.jeremyh.xyz/",
           "tags": [
+            "antibot",
+            "anubis",
             "clearnet",
-            "https"
+            "https",
+            "ipv4",
+            "ipv6"
           ]
         },
         {
@@ -2675,16 +2680,6 @@
             "https",
             "ipv4",
             "ipv6"
-          ]
-        },
-        {
-          "url": "https://redlib.privacy.deals/",
-          "tags": [
-            "antibot",
-            "anubis",
-            "clearnet",
-            "https",
-            "ipv4"
           ]
         },
         {
@@ -6621,8 +6616,12 @@
         {
           "url": "https://search.jeremyh.xyz/",
           "tags": [
+            "antibot",
+            "anubis",
             "clearnet",
-            "https"
+            "https",
+            "ipv4",
+            "ipv6"
           ]
         },
         {
@@ -7020,6 +7019,14 @@
         },
         {
           "url": "https://searx.tsmdt.de/",
+          "tags": [
+            "clearnet",
+            "https",
+            "ipv4"
+          ]
+        },
+        {
+          "url": "https://searxng.bassblitzed.net/",
           "tags": [
             "clearnet",
             "https",
@@ -7594,6 +7601,14 @@
             "https",
             "ipv4",
             "ipv6"
+          ]
+        },
+        {
+          "url": "https://nitter.femboy.delivery/",
+          "tags": [
+            "clearnet",
+            "https",
+            "ipv4"
           ]
         },
         {
