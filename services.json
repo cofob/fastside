@@ -235,7 +235,9 @@
           "url": "https://anonoverflow.moonshadow.dev/",
           "tags": [
             "clearnet",
-            "https"
+            "https",
+            "ipv4",
+            "ipv6"
           ]
         },
         {
@@ -320,7 +322,8 @@
           "url": "https://code.xbdm.fun/",
           "tags": [
             "clearnet",
-            "https"
+            "https",
+            "ipv4"
           ]
         },
         {
@@ -829,6 +832,14 @@
           ]
         },
         {
+          "url": "https://binternet.notbig.business/",
+          "tags": [
+            "clearnet",
+            "https",
+            "ipv4"
+          ]
+        },
+        {
           "url": "https://binternet.privacyredirect.com/",
           "tags": [
             "clearnet",
@@ -979,7 +990,8 @@
           "tags": [
             "clearnet",
             "https",
-            "ipv4"
+            "ipv4",
+            "ipv6"
           ]
         },
         {
@@ -2393,9 +2405,12 @@
         {
           "url": "https://kittygram.kareem.one/",
           "tags": [
+            "antibot",
             "clearnet",
+            "cloudflare",
             "https",
-            "ipv4"
+            "ipv4",
+            "ipv6"
           ]
         },
         {
@@ -2728,6 +2743,14 @@
         },
         {
           "url": "https://redlib.zanity.net/",
+          "tags": [
+            "clearnet",
+            "https",
+            "ipv4"
+          ]
+        },
+        {
+          "url": "https://safereddit.com/",
           "tags": [
             "clearnet",
             "https",
@@ -4824,6 +4847,14 @@
           ]
         },
         {
+          "url": "https://privatebin.qualityaustria.com/",
+          "tags": [
+            "clearnet",
+            "https",
+            "ipv4"
+          ]
+        },
+        {
           "url": "https://privatebin.rinuploads.org/",
           "tags": [
             "antibot",
@@ -6156,7 +6187,8 @@
           "url": "https://searx.ru/",
           "tags": [
             "clearnet",
-            "https"
+            "https",
+            "ipv4"
           ]
         },
         {
@@ -6496,6 +6528,14 @@
           ]
         },
         {
+          "url": "https://search.dnslister.com/",
+          "tags": [
+            "clearnet",
+            "https",
+            "ipv4"
+          ]
+        },
+        {
           "url": "https://search.einfachzocken.eu/",
           "tags": [
             "clearnet",
@@ -6538,6 +6578,14 @@
             "https",
             "ipv4",
             "ipv6"
+          ]
+        },
+        {
+          "url": "https://search.incyberia.net/",
+          "tags": [
+            "clearnet",
+            "https",
+            "ipv4"
           ]
         },
         {
@@ -6598,8 +6646,7 @@
           "tags": [
             "clearnet",
             "https",
-            "ipv4",
-            "ipv6"
+            "ipv4"
           ]
         },
         {
@@ -6827,9 +6874,15 @@
           "url": "https://searx.githo.st/",
           "tags": [
             "clearnet",
+            "https"
+          ]
+        },
+        {
+          "url": "https://searx.idler.me/",
+          "tags": [
+            "clearnet",
             "https",
-            "ipv4",
-            "ipv6"
+            "ipv4"
           ]
         },
         {
@@ -6972,6 +7025,14 @@
           ]
         },
         {
+          "url": "https://searxng.bassblitzed.net/",
+          "tags": [
+            "clearnet",
+            "https",
+            "ipv4"
+          ]
+        },
+        {
           "url": "https://searxng.blablalinux.be/",
           "tags": [
             "clearnet",
@@ -7066,14 +7127,13 @@
           "tags": [
             "clearnet",
             "https",
-            "ipv4"
+            "ipv4",
+            "ipv6"
           ]
         },
         {
           "url": "https://searxng.paralaxitaentomology.org/",
           "tags": [
-            "antibot",
-            "anubis",
             "clearnet",
             "https",
             "ipv4"
@@ -7523,6 +7583,17 @@
           ]
         },
         {
+          "url": "https://lightbrd.com/",
+          "tags": [
+            "antibot",
+            "clearnet",
+            "cloudflare",
+            "https",
+            "ipv4",
+            "ipv6"
+          ]
+        },
+        {
           "url": "https://nitter.catsarch.com/",
           "tags": [
             "clearnet",
@@ -7538,6 +7609,14 @@
             "https",
             "ipv4",
             "ipv6"
+          ]
+        },
+        {
+          "url": "https://nitter.femboy.delivery/",
+          "tags": [
+            "clearnet",
+            "https",
+            "ipv4"
           ]
         },
         {
@@ -7574,8 +7653,7 @@
           "url": "https://nitter.meowing.monster/",
           "tags": [
             "clearnet",
-            "https",
-            "ipv4"
+            "https"
           ]
         },
         {
@@ -7600,7 +7678,8 @@
           "tags": [
             "clearnet",
             "https",
-            "ipv4"
+            "ipv4",
+            "ipv6"
           ]
         },
         {
@@ -7631,6 +7710,17 @@
         },
         {
           "url": "https://nitter.r4fo.com/",
+          "tags": [
+            "antibot",
+            "clearnet",
+            "cloudflare",
+            "https",
+            "ipv4",
+            "ipv6"
+          ]
+        },
+        {
+          "url": "https://nitter.space/",
           "tags": [
             "antibot",
             "clearnet",
@@ -7677,8 +7767,7 @@
           "tags": [
             "clearnet",
             "https",
-            "ipv4",
-            "ipv6"
+            "ipv4"
           ]
         },
         {
@@ -7706,8 +7795,6 @@
         {
           "url": "https://tw.eir-nya.gay/",
           "tags": [
-            "antibot",
-            "anubis",
             "clearnet",
             "https",
             "ipv4"
@@ -7723,12 +7810,8 @@
         {
           "url": "https://x.yuuki.sh/",
           "tags": [
-            "antibot",
             "clearnet",
-            "cloudflare",
-            "https",
-            "ipv4",
-            "ipv6"
+            "https"
           ]
         },
         {
@@ -7743,8 +7826,12 @@
         {
           "url": "https://xcopy.uk/",
           "tags": [
+            "antibot",
             "clearnet",
-            "https"
+            "cloudflare",
+            "https",
+            "ipv4",
+            "ipv6"
           ]
         },
         {
@@ -8350,8 +8437,7 @@
           "url": "https://tent.deep-swarm.xyz/",
           "tags": [
             "clearnet",
-            "https",
-            "ipv4"
+            "https"
           ]
         },
         {
@@ -8365,6 +8451,14 @@
         },
         {
           "url": "https://tent.nbh.ax/",
+          "tags": [
+            "clearnet",
+            "https",
+            "ipv4"
+          ]
+        },
+        {
+          "url": "https://tent.notbig.business/",
           "tags": [
             "clearnet",
             "https",
