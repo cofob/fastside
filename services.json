@@ -436,6 +436,8 @@
         {
           "url": "https://overflow.hostux.net/",
           "tags": [
+            "antibot",
+            "anubis",
             "clearnet",
             "https",
             "ipv4",
@@ -5609,8 +5611,6 @@
         {
           "url": "https://imgur.artemislena.eu/",
           "tags": [
-            "antibot",
-            "anubis",
             "clearnet",
             "https",
             "ipv4",
@@ -6520,9 +6520,7 @@
           "url": "https://search.ctq.ro/",
           "tags": [
             "clearnet",
-            "https",
-            "ipv4",
-            "ipv6"
+            "https"
           ]
         },
         {
@@ -6759,8 +6757,6 @@
         {
           "url": "https://search.serpensin.com/",
           "tags": [
-            "antibot",
-            "anubis",
             "clearnet",
             "https",
             "ipv4",
@@ -6928,8 +6924,6 @@
         {
           "url": "https://searx.ononoki.org/",
           "tags": [
-            "antibot",
-            "anubis",
             "clearnet",
             "https",
             "ipv4",
