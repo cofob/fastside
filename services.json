@@ -1202,6 +1202,8 @@
         {
           "url": "https://dumb.artemislena.eu/",
           "tags": [
+            "antibot",
+            "anubis",
             "clearnet",
             "https",
             "ipv4",
@@ -2404,12 +2406,8 @@
         {
           "url": "https://kittygram.kareem.one/",
           "tags": [
-            "antibot",
             "clearnet",
-            "cloudflare",
-            "https",
-            "ipv4",
-            "ipv6"
+            "https"
           ]
         },
         {
@@ -6283,8 +6281,6 @@
         {
           "url": "http://searxngorpgnztkcftpz3ycdpyajd4q55y2nejw3tbszocht5zdh4lyd.onion/",
           "tags": [
-            "antibot",
-            "anubis",
             "http",
             "tor"
           ]
@@ -6944,6 +6940,15 @@
         },
         {
           "url": "https://searx.perennialte.ch/",
+          "tags": [
+            "clearnet",
+            "https",
+            "ipv4",
+            "ipv6"
+          ]
+        },
+        {
+          "url": "https://searx.rajimayur.me/",
           "tags": [
             "clearnet",
             "https",
@@ -7638,12 +7643,8 @@
         {
           "url": "https://nitter.kareem.one/",
           "tags": [
-            "antibot",
             "clearnet",
-            "cloudflare",
-            "https",
-            "ipv4",
-            "ipv6"
+            "https"
           ]
         },
         {
@@ -7751,12 +7752,8 @@
         {
           "url": "https://nitterts.pages.dev/",
           "tags": [
-            "antibot",
             "clearnet",
-            "cloudflare",
-            "https",
-            "ipv4",
-            "ipv6"
+            "https"
           ]
         },
         {
