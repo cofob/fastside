@@ -1812,7 +1812,6 @@
           "url": "https://invidious.f5.si/",
           "tags": [
             "antibot",
-            "anubis",
             "clearnet",
             "cloudflare",
             "https",
@@ -6492,8 +6491,7 @@
           "url": "https://search.bladerunn.in/",
           "tags": [
             "clearnet",
-            "https",
-            "ipv4"
+            "https"
           ]
         },
         {
@@ -7408,9 +7406,7 @@
         {
           "url": "https://send.cyberjake.xyz/",
           "tags": [
-            "antibot",
             "clearnet",
-            "cloudflare",
             "https",
             "ipv4",
             "ipv6"
