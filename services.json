@@ -6615,9 +6615,12 @@
         {
           "url": "https://search.jns.net.ar/",
           "tags": [
+            "antibot",
             "clearnet",
+            "cloudflare",
             "https",
-            "ipv4"
+            "ipv4",
+            "ipv6"
           ]
         },
         {
@@ -7733,6 +7736,15 @@
           ]
         },
         {
+          "url": "https://nitter.tiekoetter.is/",
+          "tags": [
+            "clearnet",
+            "https",
+            "ipv4",
+            "ipv6"
+          ]
+        },
+        {
           "url": "https://nitter.xitter.cc/",
           "tags": [
             "antibot",
@@ -7761,6 +7773,17 @@
         },
         {
           "url": "https://shi.meowing.de/",
+          "tags": [
+            "antibot",
+            "clearnet",
+            "cloudflare",
+            "https",
+            "ipv4",
+            "ipv6"
+          ]
+        },
+        {
+          "url": "https://shitter.privacy2026.st/",
           "tags": [
             "antibot",
             "clearnet",
