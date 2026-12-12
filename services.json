@@ -1203,8 +1203,6 @@
         {
           "url": "https://dumb.artemislena.eu/",
           "tags": [
-            "antibot",
-            "anubis",
             "clearnet",
             "https",
             "ipv4",
@@ -7185,8 +7183,11 @@
         {
           "url": "https://seek.fyi/",
           "tags": [
+            "antibot",
             "clearnet",
-            "https"
+            "cloudflare",
+            "https",
+            "ipv4"
           ]
         },
         {
