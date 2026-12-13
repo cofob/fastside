@@ -962,6 +962,8 @@
         {
           "url": "https://breeze.hostux.net/",
           "tags": [
+            "antibot",
+            "anubis",
             "clearnet",
             "https",
             "ipv4",
@@ -2661,6 +2663,8 @@
         {
           "url": "https://redlib.hbubli.cc/",
           "tags": [
+            "antibot",
+            "anubis",
             "clearnet",
             "https",
             "ipv4",
