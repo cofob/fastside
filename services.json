@@ -300,7 +300,8 @@
           "url": "https://ao.rootdo.com/",
           "tags": [
             "clearnet",
-            "https"
+            "https",
+            "ipv4"
           ]
         },
         {
@@ -1034,8 +1035,6 @@
         {
           "url": "https://breezewiki.woodland.cafe/",
           "tags": [
-            "antibot",
-            "anubis",
             "clearnet",
             "https",
             "ipv4"
@@ -5107,8 +5106,6 @@
         {
           "url": "https://tb.opnxng.com/",
           "tags": [
-            "antibot",
-            "anubis",
             "clearnet",
             "https",
             "ipv4",
@@ -5632,8 +5629,6 @@
         {
           "url": "https://r.opnxng.com/",
           "tags": [
-            "antibot",
-            "anubis",
             "clearnet",
             "https",
             "ipv4",
@@ -6667,6 +6662,14 @@
           ]
         },
         {
+          "url": "https://search.misttechnologies.net/",
+          "tags": [
+            "clearnet",
+            "https",
+            "ipv4"
+          ]
+        },
+        {
           "url": "https://search.mizuki.st/",
           "tags": [
             "clearnet",
@@ -6753,6 +6756,8 @@
         {
           "url": "https://search.serpensin.com/",
           "tags": [
+            "antibot",
+            "anubis",
             "clearnet",
             "https",
             "ipv4",
@@ -7805,6 +7810,8 @@
         {
           "url": "https://tw.eir-nya.gay/",
           "tags": [
+            "antibot",
+            "anubis",
             "clearnet",
             "https",
             "ipv4"
