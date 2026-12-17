@@ -216,10 +216,7 @@
         {
           "url": "https://anonflow.aketawi.space/",
           "tags": [
-            "antibot",
-            "anubis",
             "clearnet",
-            "cloudflare",
             "https",
             "ipv4",
             "ipv6"
@@ -1251,10 +1248,7 @@
         {
           "url": "https://dumb.jeikobu.net/",
           "tags": [
-            "antibot",
-            "anubis",
             "clearnet",
-            "cloudflare",
             "https",
             "ipv4",
             "ipv6"
@@ -1326,6 +1320,8 @@
         {
           "url": "https://eddrit.com/",
           "tags": [
+            "antibot",
+            "anubis",
             "clearnet",
             "https",
             "ipv4",
