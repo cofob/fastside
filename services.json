@@ -1326,8 +1326,6 @@
         {
           "url": "https://eddrit.com/",
           "tags": [
-            "antibot",
-            "anubis",
             "clearnet",
             "https",
             "ipv4",
@@ -1815,9 +1813,13 @@
         {
           "url": "https://invidious.f5.si/",
           "tags": [
+            "antibot",
+            "anubis",
             "clearnet",
+            "cloudflare",
             "https",
-            "ipv4"
+            "ipv4",
+            "ipv6"
           ]
         },
         {
@@ -2684,8 +2686,6 @@
         {
           "url": "https://redlib.privadency.com/",
           "tags": [
-            "antibot",
-            "anubis",
             "clearnet",
             "https",
             "ipv4"
@@ -3829,7 +3829,8 @@
           "url": "https://pixivfe.thebunny.zone/",
           "tags": [
             "clearnet",
-            "https"
+            "https",
+            "ipv4"
           ]
         }
       ]
@@ -3849,6 +3850,8 @@
         {
           "url": "https://poketube.fun/",
           "tags": [
+            "antibot",
+            "anubis",
             "clearnet",
             "https",
             "ipv4"
