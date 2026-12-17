@@ -1248,7 +1248,10 @@
         {
           "url": "https://dumb.jeikobu.net/",
           "tags": [
+            "antibot",
+            "anubis",
             "clearnet",
+            "cloudflare",
             "https",
             "ipv4",
             "ipv6"
@@ -2396,7 +2399,8 @@
           "url": "https://kittygram.irelephant.net/",
           "tags": [
             "clearnet",
-            "https"
+            "https",
+            "ipv4"
           ]
         },
         {
@@ -7117,9 +7121,7 @@
           "url": "https://searxng.gr/",
           "tags": [
             "clearnet",
-            "https",
-            "ipv4",
-            "ipv6"
+            "https"
           ]
         },
         {
