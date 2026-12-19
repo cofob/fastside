@@ -1035,6 +1035,8 @@
         {
           "url": "https://breezewiki.woodland.cafe/",
           "tags": [
+            "antibot",
+            "anubis",
             "clearnet",
             "https",
             "ipv4"
@@ -4826,6 +4828,14 @@
           ]
         },
         {
+          "url": "https://privatebin.mupim.ar/",
+          "tags": [
+            "clearnet",
+            "https",
+            "ipv4"
+          ]
+        },
+        {
           "url": "https://privatebin.net/",
           "tags": [
             "clearnet",
@@ -6671,7 +6681,8 @@
           "tags": [
             "clearnet",
             "https",
-            "ipv4"
+            "ipv4",
+            "ipv6"
           ]
         },
         {
