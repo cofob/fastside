@@ -438,6 +438,8 @@
         {
           "url": "https://overflow.hostux.net/",
           "tags": [
+            "antibot",
+            "anubis",
             "clearnet",
             "https",
             "ipv4",
@@ -6674,6 +6676,14 @@
         },
         {
           "url": "https://search.mizuki.st/",
+          "tags": [
+            "clearnet",
+            "https",
+            "ipv4"
+          ]
+        },
+        {
+          "url": "https://search.mizuki.st/.well-known/wisteria/forward_auth/challenge?redirect_uri=/",
           "tags": [
             "clearnet",
             "https",
