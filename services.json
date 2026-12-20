@@ -4949,12 +4949,8 @@
         {
           "url": "https://secure.4it.com.au/",
           "tags": [
-            "antibot",
             "clearnet",
-            "cloudflare",
-            "https",
-            "ipv4",
-            "ipv6"
+            "https"
           ]
         },
         {
@@ -8035,7 +8031,8 @@
           "url": "https://st.tokhmi.xyz/",
           "tags": [
             "clearnet",
-            "https"
+            "https",
+            "ipv4"
           ]
         },
         {
