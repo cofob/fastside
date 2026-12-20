@@ -217,6 +217,7 @@
           "url": "https://anonflow.aketawi.space/",
           "tags": [
             "antibot",
+            "anubis",
             "clearnet",
             "cloudflare",
             "https",
@@ -299,7 +300,8 @@
           "url": "https://ao.rootdo.com/",
           "tags": [
             "clearnet",
-            "https"
+            "https",
+            "ipv4"
           ]
         },
         {
@@ -1324,6 +1326,8 @@
         {
           "url": "https://eddrit.com/",
           "tags": [
+            "antibot",
+            "anubis",
             "clearnet",
             "https",
             "ipv4",
@@ -2399,15 +2403,18 @@
           "tags": [
             "clearnet",
             "https",
-            "ipv4",
-            "ipv6"
+            "ipv4"
           ]
         },
         {
           "url": "https://kittygram.kareem.one/",
           "tags": [
+            "antibot",
             "clearnet",
-            "https"
+            "cloudflare",
+            "https",
+            "ipv4",
+            "ipv6"
           ]
         },
         {
@@ -2709,12 +2716,8 @@
         {
           "url": "https://redlib.thepixora.com/",
           "tags": [
-            "antibot",
             "clearnet",
-            "cloudflare",
-            "https",
-            "ipv4",
-            "ipv6"
+            "https"
           ]
         },
         {
@@ -4825,6 +4828,14 @@
           ]
         },
         {
+          "url": "https://privatebin.mupim.ar/",
+          "tags": [
+            "clearnet",
+            "https",
+            "ipv4"
+          ]
+        },
+        {
           "url": "https://privatebin.net/",
           "tags": [
             "clearnet",
@@ -4938,12 +4949,8 @@
         {
           "url": "https://secure.4it.com.au/",
           "tags": [
-            "antibot",
             "clearnet",
-            "cloudflare",
-            "https",
-            "ipv4",
-            "ipv6"
+            "https"
           ]
         },
         {
@@ -5110,8 +5117,6 @@
         {
           "url": "https://tb.opnxng.com/",
           "tags": [
-            "antibot",
-            "anubis",
             "clearnet",
             "https",
             "ipv4",
@@ -5635,8 +5640,6 @@
         {
           "url": "https://r.opnxng.com/",
           "tags": [
-            "antibot",
-            "anubis",
             "clearnet",
             "https",
             "ipv4",
@@ -6492,8 +6495,7 @@
           "url": "https://search.bladerunn.in/",
           "tags": [
             "clearnet",
-            "https",
-            "ipv4"
+            "https"
           ]
         },
         {
@@ -6578,7 +6580,8 @@
           "tags": [
             "clearnet",
             "https",
-            "ipv4"
+            "ipv4",
+            "ipv6"
           ]
         },
         {
@@ -6620,9 +6623,12 @@
         {
           "url": "https://search.jns.net.ar/",
           "tags": [
+            "antibot",
             "clearnet",
+            "cloudflare",
             "https",
-            "ipv4"
+            "ipv4",
+            "ipv6"
           ]
         },
         {
@@ -6668,12 +6674,28 @@
           ]
         },
         {
-          "url": "https://search.mizuki.st/",
+          "url": "https://search.misttechnologies.net/",
           "tags": [
             "clearnet",
             "https",
             "ipv4",
             "ipv6"
+          ]
+        },
+        {
+          "url": "https://search.mizuki.st/",
+          "tags": [
+            "clearnet",
+            "https",
+            "ipv4"
+          ]
+        },
+        {
+          "url": "https://search.mizuki.st/.well-known/wisteria/forward_auth/challenge?redirect_uri=/",
+          "tags": [
+            "clearnet",
+            "https",
+            "ipv4"
           ]
         },
         {
@@ -7186,8 +7208,11 @@
         {
           "url": "https://seek.fyi/",
           "tags": [
+            "antibot",
             "clearnet",
-            "https"
+            "cloudflare",
+            "https",
+            "ipv4"
           ]
         },
         {
@@ -7408,9 +7433,7 @@
         {
           "url": "https://send.cyberjake.xyz/",
           "tags": [
-            "antibot",
             "clearnet",
-            "cloudflare",
             "https",
             "ipv4",
             "ipv6"
@@ -7645,8 +7668,12 @@
         {
           "url": "https://nitter.kareem.one/",
           "tags": [
+            "antibot",
             "clearnet",
-            "https"
+            "cloudflare",
+            "https",
+            "ipv4",
+            "ipv6"
           ]
         },
         {
@@ -7740,6 +7767,15 @@
           ]
         },
         {
+          "url": "https://nitter.tiekoetter.is/",
+          "tags": [
+            "clearnet",
+            "https",
+            "ipv4",
+            "ipv6"
+          ]
+        },
+        {
           "url": "https://nitter.xitter.cc/",
           "tags": [
             "antibot",
@@ -7778,7 +7814,7 @@
           ]
         },
         {
-          "url": "https://shitter.thepixora.com/",
+          "url": "https://shitter.privacy2026.st/",
           "tags": [
             "antibot",
             "clearnet",
@@ -7786,6 +7822,13 @@
             "https",
             "ipv4",
             "ipv6"
+          ]
+        },
+        {
+          "url": "https://shitter.thepixora.com/",
+          "tags": [
+            "clearnet",
+            "https"
           ]
         },
         {
@@ -8861,12 +8904,8 @@
         {
           "url": "https://wiki.owo.si/",
           "tags": [
-            "antibot",
             "clearnet",
-            "cloudflare",
-            "https",
-            "ipv4",
-            "ipv6"
+            "https"
           ]
         },
         {
