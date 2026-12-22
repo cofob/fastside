@@ -4312,6 +4312,17 @@
           ]
         },
         {
+          "url": "https://paste.dunkelheit.org/",
+          "tags": [
+            "antibot",
+            "clearnet",
+            "cloudflare",
+            "https",
+            "ipv4",
+            "ipv6"
+          ]
+        },
+        {
           "url": "https://paste.dvotx.org/",
           "tags": [
             "clearnet",
@@ -5111,8 +5122,7 @@
           "url": "https://priviblur.thebunny.zone/",
           "tags": [
             "clearnet",
-            "https",
-            "ipv4"
+            "https"
           ]
         },
         {
