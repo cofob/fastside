@@ -963,8 +963,6 @@
         {
           "url": "https://breeze.hostux.net/",
           "tags": [
-            "antibot",
-            "anubis",
             "clearnet",
             "https",
             "ipv4",
@@ -5122,7 +5120,8 @@
           "url": "https://priviblur.thebunny.zone/",
           "tags": [
             "clearnet",
-            "https"
+            "https",
+            "ipv4"
           ]
         },
         {
@@ -6569,8 +6568,6 @@
         {
           "url": "https://search.hbubli.cc/",
           "tags": [
-            "antibot",
-            "anubis",
             "clearnet",
             "https",
             "ipv4",
