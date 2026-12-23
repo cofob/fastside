@@ -7445,7 +7445,9 @@
         {
           "url": "https://send.cyberjake.xyz/",
           "tags": [
+            "antibot",
             "clearnet",
+            "cloudflare",
             "https",
             "ipv4",
             "ipv6"
