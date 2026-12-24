@@ -1809,7 +1809,8 @@
           "url": "https://inv.zoomerville.com/",
           "tags": [
             "clearnet",
-            "https"
+            "https",
+            "ipv4"
           ]
         },
         {
