@@ -1809,7 +1809,8 @@
           "url": "https://inv.zoomerville.com/",
           "tags": [
             "clearnet",
-            "https"
+            "https",
+            "ipv4"
           ]
         },
         {
@@ -4210,7 +4211,8 @@
           "tags": [
             "clearnet",
             "https",
-            "ipv4"
+            "ipv4",
+            "ipv6"
           ]
         },
         {
@@ -4226,9 +4228,7 @@
           "url": "https://p.kll.li/",
           "tags": [
             "clearnet",
-            "https",
-            "ipv4",
-            "ipv6"
+            "https"
           ]
         },
         {
@@ -6673,8 +6673,7 @@
           "url": "https://search.mectov.my.id/",
           "tags": [
             "clearnet",
-            "https",
-            "ipv4"
+            "https"
           ]
         },
         {
@@ -7445,7 +7444,9 @@
         {
           "url": "https://send.cyberjake.xyz/",
           "tags": [
+            "antibot",
             "clearnet",
+            "cloudflare",
             "https",
             "ipv4",
             "ipv6"
