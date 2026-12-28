@@ -438,8 +438,6 @@
         {
           "url": "https://overflow.hostux.net/",
           "tags": [
-            "antibot",
-            "anubis",
             "clearnet",
             "https",
             "ipv4",
@@ -620,9 +618,7 @@
         {
           "url": "https://biblioreads.mooo.com/",
           "tags": [
-            "antibot",
             "clearnet",
-            "cloudflare",
             "https",
             "ipv4",
             "ipv6"
@@ -861,6 +857,14 @@
         },
         {
           "url": "https://binternet.revvy.de/",
+          "tags": [
+            "clearnet",
+            "https",
+            "ipv4"
+          ]
+        },
+        {
+          "url": "https://binternet.sudobaka.dev/",
           "tags": [
             "clearnet",
             "https",
@@ -6570,6 +6574,8 @@
         {
           "url": "https://search.hbubli.cc/",
           "tags": [
+            "antibot",
+            "anubis",
             "clearnet",
             "https",
             "ipv4",
