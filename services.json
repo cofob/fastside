@@ -1043,8 +1043,6 @@
         {
           "url": "https://breezewiki.woodland.cafe/",
           "tags": [
-            "antibot",
-            "anubis",
             "clearnet",
             "https",
             "ipv4"
@@ -6702,6 +6700,14 @@
         },
         {
           "url": "https://search.mizuki.st/",
+          "tags": [
+            "clearnet",
+            "https",
+            "ipv4"
+          ]
+        },
+        {
+          "url": "https://search.mizuki.st/.well-known/wisteria/forward_auth/challenge?redirect_uri=%2F/",
           "tags": [
             "clearnet",
             "https",
