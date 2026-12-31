@@ -7699,6 +7699,17 @@
           ]
         },
         {
+          "url": "https://nitter.kareem.st/",
+          "tags": [
+            "antibot",
+            "clearnet",
+            "cloudflare",
+            "https",
+            "ipv4",
+            "ipv6"
+          ]
+        },
+        {
           "url": "https://nitter.meowing.monster/",
           "tags": [
             "clearnet",
