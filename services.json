@@ -1825,6 +1825,7 @@
           "url": "https://invidious.f5.si/",
           "tags": [
             "antibot",
+            "anubis",
             "clearnet",
             "cloudflare",
             "https",
@@ -7831,8 +7832,12 @@
         {
           "url": "https://nitterts.pages.dev/",
           "tags": [
+            "antibot",
             "clearnet",
-            "https"
+            "cloudflare",
+            "https",
+            "ipv4",
+            "ipv6"
           ]
         },
         {
