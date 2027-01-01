@@ -2709,7 +2709,9 @@
         {
           "url": "https://redlib.r4fo.com/",
           "tags": [
+            "antibot",
             "clearnet",
+            "cloudflare",
             "https",
             "ipv4",
             "ipv6"
@@ -3567,9 +3569,7 @@
         {
           "url": "https://neuters.de/",
           "tags": [
-            "antibot",
             "clearnet",
-            "cloudflare",
             "https",
             "ipv4",
             "ipv6"
@@ -6342,6 +6342,15 @@
         },
         {
           "url": "https://baresearch.org/",
+          "tags": [
+            "clearnet",
+            "https",
+            "ipv4",
+            "ipv6"
+          ]
+        },
+        {
+          "url": "https://boymoder.org/",
           "tags": [
             "clearnet",
             "https",
