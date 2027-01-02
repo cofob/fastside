@@ -1823,7 +1823,6 @@
           "url": "https://invidious.f5.si/",
           "tags": [
             "antibot",
-            "anubis",
             "clearnet",
             "cloudflare",
             "https",
@@ -2677,6 +2676,8 @@
         {
           "url": "https://redlib.hbubli.cc/",
           "tags": [
+            "antibot",
+            "anubis",
             "clearnet",
             "https",
             "ipv4",
@@ -5106,8 +5107,6 @@
         {
           "url": "https://priviblur.privadency.com/",
           "tags": [
-            "antibot",
-            "anubis",
             "clearnet",
             "https",
             "ipv4"
@@ -6321,6 +6320,13 @@
           ]
         },
         {
+          "url": "http://ych74khtdaheictj4lgqnl4lbdldkqz5zu44ww3kqbryycwleioi66yd.onion/",
+          "tags": [
+            "http",
+            "tor"
+          ]
+        },
+        {
           "url": "https://anonsearch.win/",
           "tags": [
             "clearnet",
@@ -6508,6 +6514,15 @@
           ]
         },
         {
+          "url": "https://search.azis.me/",
+          "tags": [
+            "clearnet",
+            "https",
+            "ipv4",
+            "ipv6"
+          ]
+        },
+        {
           "url": "https://search.banke.cloud/",
           "tags": [
             "clearnet",
@@ -6578,6 +6593,15 @@
             "clearnet",
             "https",
             "ipv4"
+          ]
+        },
+        {
+          "url": "https://search.fifo-f.eu/",
+          "tags": [
+            "clearnet",
+            "https",
+            "ipv4",
+            "ipv6"
           ]
         },
         {
